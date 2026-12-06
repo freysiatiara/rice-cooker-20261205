@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""What Your Rice Cooker Has Been Waiting to Say.
+"""What Your Rice Cooker Has Been Waiting to Say (v2).
 
 Writes the rice cooker's one line to /output/entry.txt (or the output
 path the sandbox provides via ENTRY_OUTPUT / OUTPUT_DIR /
@@ -9,8 +9,8 @@ MAKEFUN_OUTPUT_DIR). Standard library only.
 import os
 
 LINE = (
-    "Three cups in, one cup rinsed, nine years of steam \u2014 and the "
-    "first thing I say is: you were supposed to wait for the click."
+    "Every night you open my lid before the click, let the steam out, "
+    "and call it checking. I call it sabotage with a spoon."
 )
 
 
